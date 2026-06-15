@@ -1,18 +1,15 @@
-                           🚀 Live Demo:
-                                        https://diabetes-prediction-dashboard-mvaeghmtjxvzk5rk6qhnz6.streamlit.app/
+# 🩺 Diabetes Prediction Dashboard
 
+🚀 Live Demo: https://diabetes-prediction-dashboard-mvaeghmtjxvzk5rk6qhnz6.streamlit.app/
 
-
-# Diabetes Prediction Dashboard
-
-This project is a Machine Learning based Diabetes Prediction System developed using Python, Scikit-learn, and Streamlit. The model predicts whether a person is diabetic based on medical parameters such as glucose level, blood pressure, BMI, insulin level, and age.
+This project is a Machine Learning based Diabetes Prediction System built using Python, Scikit-learn, and Streamlit. The application predicts whether a person is diabetic based on medical parameters such as glucose level, blood pressure, BMI, insulin level, and age.
 
 ## Features
 
 * Interactive Streamlit Dashboard
-* Real-time Diabetes Prediction
+* Real-time Predictions
 * Machine Learning Classification Model
-* User-friendly Interface
+* User-Friendly Interface
 
 ## Technologies Used
 
